@@ -1,0 +1,17 @@
+ {
+  "name": "THE BENI #1",
+  "symbol": "BENI",
+  "description": "The Beni",
+  "image": "imageUri",
+  "attributes": [
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "imageUri",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
